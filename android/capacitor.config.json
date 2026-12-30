@@ -1,0 +1,7 @@
+{
+  "appId": "ir.fardanik.app",
+  "appName": "فردانیک",
+  "webDir": "www",
+  "server": { "url": "https://app.fardanik.ir", "androidScheme": "https", "errorPath": "index.html" },
+  "android": { "backgroundColor": "#F7F5EE" }
+}

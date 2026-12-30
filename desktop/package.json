@@ -1,0 +1,21 @@
+{
+  "name": "fardanik",
+  "productName": "Fardanik",
+  "version": "1.0.0",
+  "description": "فردانیک، کلاس آنلاین مدرسه",
+  "main": "main.js",
+  "author": "Fardanik",
+  "license": "UNLICENSED",
+  "scripts": { "dist": "electron-builder --publish never" },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "ir.fardanik.desktop",
+    "productName": "Fardanik",
+    "files": ["main.js", "offline.html", "build/icon-512.png"],
+    "directories": { "output": "dist" },
+    "win": { "target": "nsis", "icon": "build/icon.ico", "artifactName": "fardanik-setup.${ext}" },
+    "nsis": { "oneClick": true, "shortcutName": "فردانیک", "createDesktopShortcut": true },
+    "mac": { "target": [{ "target": "dmg", "arch": ["universal"] }], "icon": "build/icon.png", "category": "public.app-category.education", "artifactName": "fardanik.${ext}", "identity": null },
+    "linux": { "target": "AppImage", "icon": "build/icon-512.png", "artifactName": "fardanik.${ext}", "category": "Education" }
+  }
+}
